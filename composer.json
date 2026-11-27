@@ -5,8 +5,8 @@
     "autoload": {
         "psr-4": {
             "Model\\": "src/Model/",
-            "View\\": "src/View",
-            "Controller\\": "src/Controller"
+            "View\\": "src/View/",
+            "Controller\\": "src/Controller/"
         }
     },
     "authors": [

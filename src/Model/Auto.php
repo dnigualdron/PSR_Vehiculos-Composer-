@@ -1,6 +1,7 @@
 <?php
 
 namespace Model;
+use Model\Vehiculo;
 
 class Auto extends Vehiculo {
     private $numeroPuertas;

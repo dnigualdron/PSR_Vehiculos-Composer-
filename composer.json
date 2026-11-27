@@ -1,0 +1,19 @@
+{
+    "name": "daniela/psr_vehculos",
+    "description": "Aprendiendo a usar el composer PSR",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Model\\": "src/Model/",
+            "View\\": "src/View",
+            "Controller\\": "src/Controller"
+        }
+    },
+    "authors": [
+        {
+            "name": "Dni-gualdron",
+            "email": "danielagualdron8@gmail.com"
+        }
+    ],
+    "require": {}
+}
